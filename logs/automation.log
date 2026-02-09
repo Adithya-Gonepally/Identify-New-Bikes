@@ -1,0 +1,85 @@
+2026-02-09 10:28:15 [TestNG-test-ChromeTest-3] INFO  testCases.TC_003_UsedCars - Hovered over More
+2026-02-09 10:28:17 [TestNG-test-ChromeTest-5] INFO  testCases.TC_004_InvalidUserDetails - Switched to Login Page
+2026-02-09 10:28:18 [TestNG-test-ChromeTest-5] INFO  testCases.TC_004_InvalidUserDetails - Invalid input is entered
+2026-02-09 10:28:18 [TestNG-test-ChromeTest-2] INFO  testCases.TC_002_UpComingBikes - Clicked on Upcoming Bikes
+2026-02-09 10:28:18 [TestNG-test-ChromeTest-5] INFO  testCases.TC_004_InvalidUserDetails - Clicked on Next Button
+2026-02-09 10:28:18 [TestNG-test-ChromeTest-5] INFO  testCases.TC_004_InvalidUserDetails - Captured a ScreenShot
+2026-02-09 10:28:18 [TestNG-test-ChromeTest-5] INFO  testCases.TC_004_InvalidUserDetails - ** Finished TC_004_InvalidUserDetails **
+2026-02-09 10:28:19 [TestNG-test-ChromeTest-3] INFO  testCases.TC_003_UsedCars - Clicked on Used Cars
+2026-02-09 10:28:19 [TestNG-test-ChromeTest-2] INFO  testCases.TC_002_UpComingBikes - Selected the Bike Model
+2026-02-09 10:28:20 [TestNG-test-ChromeTest-3] INFO  testCases.TC_003_UsedCars - Selected City as Chennai
+2026-02-09 10:28:21 [TestNG-test-ChromeTest-3] INFO  testCases.TC_003_UsedCars - Retrieved all Popular Models
+2026-02-09 10:28:21 [TestNG-test-ChromeTest-3] INFO  testCases.TC_003_UsedCars - ** Finished TC_003_UsedCars **
+2026-02-09 10:28:31 [TestNG-test-ChromeTest-2] INFO  testCases.TC_002_UpComingBikes - Retrieved Bike Details
+2026-02-09 10:28:31 [TestNG-test-ChromeTest-2] INFO  testCases.TC_002_UpComingBikes - ** Finished TC_002_UpComingBikes **
+2026-02-09 10:29:36 [main] INFO  testCases.TC_002_UpComingBikes - ** Starting TC_002_UpComingBikes **
+2026-02-09 10:29:38 [main] INFO  testCases.TC_002_UpComingBikes - Hovered on NewBikes
+2026-02-09 10:29:39 [main] INFO  testCases.TC_002_UpComingBikes - Clicked on Upcoming Bikes
+2026-02-09 10:29:40 [main] INFO  testCases.TC_002_UpComingBikes - Selected the Bike Model
+2026-02-09 10:29:52 [main] INFO  testCases.TC_002_UpComingBikes - Retrieved Bike Details
+2026-02-09 10:29:52 [main] INFO  testCases.TC_002_UpComingBikes - ** Finished TC_002_UpComingBikes **
+2026-02-09 10:30:02 [main] INFO  testCases.TC_003_UsedCars - ** Started TC_003_UsedCars **
+2026-02-09 10:30:03 [main] INFO  testCases.TC_003_UsedCars - Hovered over More
+2026-02-09 10:30:06 [main] INFO  testCases.TC_003_UsedCars - Clicked on Used Cars
+2026-02-09 10:30:06 [main] INFO  testCases.TC_003_UsedCars - Selected City as Chennai
+2026-02-09 10:30:07 [main] INFO  testCases.TC_003_UsedCars - Retrieved all Popular Models
+2026-02-09 10:30:07 [main] INFO  testCases.TC_003_UsedCars - ** Finished TC_003_UsedCars **
+2026-02-09 10:30:16 [main] INFO  testCases.TC_004_InvalidUserDetails - ** Started TC_004_InvalidUserDetails **
+2026-02-09 10:30:17 [main] INFO  testCases.TC_004_InvalidUserDetails - Clicked on Login icon
+2026-02-09 10:30:17 [main] INFO  testCases.TC_004_InvalidUserDetails - Selected Google as Signin Option
+2026-02-09 10:30:17 [main] INFO  testCases.TC_004_InvalidUserDetails - Switched to Login Page
+2026-02-09 10:30:19 [main] INFO  testCases.TC_004_InvalidUserDetails - Invalid input is entered
+2026-02-09 10:30:19 [main] INFO  testCases.TC_004_InvalidUserDetails - Clicked on Next Button
+2026-02-09 10:30:21 [main] INFO  testCases.TC_004_InvalidUserDetails - Captured a ScreenShot
+2026-02-09 10:30:21 [main] INFO  testCases.TC_004_InvalidUserDetails - ** Finished TC_004_InvalidUserDetails **
+2026-02-09 10:33:01 [main] INFO  testCases.TC_002_UpComingBikes - ** Starting TC_002_UpComingBikes **
+2026-02-09 10:33:02 [main] INFO  testCases.TC_002_UpComingBikes - Hovered on NewBikes
+2026-02-09 10:33:04 [main] INFO  testCases.TC_002_UpComingBikes - Clicked on Upcoming Bikes
+2026-02-09 10:33:05 [main] INFO  testCases.TC_002_UpComingBikes - Selected the Bike Model
+2026-02-09 10:33:22 [main] INFO  testCases.TC_002_UpComingBikes - Retrieved Bike Details
+2026-02-09 10:33:22 [main] INFO  testCases.TC_002_UpComingBikes - ** Finished TC_002_UpComingBikes **
+2026-02-09 10:33:32 [main] INFO  testCases.TC_003_UsedCars - ** Started TC_003_UsedCars **
+2026-02-09 10:33:33 [main] INFO  testCases.TC_003_UsedCars - Hovered over More
+2026-02-09 10:33:36 [main] INFO  testCases.TC_003_UsedCars - Clicked on Used Cars
+2026-02-09 10:33:37 [main] INFO  testCases.TC_003_UsedCars - Selected City as Chennai
+2026-02-09 10:33:52 [main] ERROR testCases.TC_003_UsedCars - Error occurred: 
+2026-02-09 10:34:10 [TestNG-test-ChromeTest-2] INFO  testCases.TC_002_UpComingBikes - ** Starting TC_002_UpComingBikes **
+2026-02-09 10:34:10 [TestNG-test-ChromeTest-1] INFO  testCases.TC_004_InvalidUserDetails - ** Started TC_004_InvalidUserDetails **
+2026-02-09 10:34:10 [TestNG-test-ChromeTest-3] INFO  testCases.TC_003_UsedCars - ** Started TC_003_UsedCars **
+2026-02-09 10:34:34 [TestNG-test-ChromeTest-1] INFO  testCases.TC_004_InvalidUserDetails - Clicked on Login icon
+2026-02-09 10:34:34 [TestNG-test-ChromeTest-3] INFO  testCases.TC_003_UsedCars - Hovered over More
+2026-02-09 10:34:36 [TestNG-test-ChromeTest-1] INFO  testCases.TC_004_InvalidUserDetails - Selected Google as Signin Option
+2026-02-09 10:34:37 [TestNG-test-ChromeTest-2] INFO  testCases.TC_002_UpComingBikes - Hovered on NewBikes
+2026-02-09 10:34:42 [TestNG-test-ChromeTest-2] INFO  testCases.TC_002_UpComingBikes - Clicked on Upcoming Bikes
+2026-02-09 10:34:42 [TestNG-test-ChromeTest-5] INFO  testCases.TC_004_InvalidUserDetails - Switched to Login Page
+2026-02-09 10:34:42 [TestNG-test-ChromeTest-5] INFO  testCases.TC_004_InvalidUserDetails - Invalid input is entered
+2026-02-09 10:34:43 [TestNG-test-ChromeTest-5] INFO  testCases.TC_004_InvalidUserDetails - Clicked on Next Button
+2026-02-09 10:34:43 [TestNG-test-ChromeTest-5] INFO  testCases.TC_004_InvalidUserDetails - Captured a ScreenShot
+2026-02-09 10:34:43 [TestNG-test-ChromeTest-5] INFO  testCases.TC_004_InvalidUserDetails - ** Finished TC_004_InvalidUserDetails **
+2026-02-09 10:34:43 [TestNG-test-ChromeTest-3] INFO  testCases.TC_003_UsedCars - Clicked on Used Cars
+2026-02-09 10:34:44 [TestNG-test-ChromeTest-3] INFO  testCases.TC_003_UsedCars - Selected City as Chennai
+2026-02-09 10:34:44 [TestNG-test-ChromeTest-1] INFO  testCases.TC_002_UpComingBikes - Selected the Bike Model
+2026-02-09 10:34:47 [TestNG-test-ChromeTest-3] INFO  testCases.TC_003_UsedCars - Retrieved all Popular Models
+2026-02-09 10:34:47 [TestNG-test-ChromeTest-3] INFO  testCases.TC_003_UsedCars - ** Finished TC_003_UsedCars **
+2026-02-09 10:34:58 [TestNG-test-ChromeTest-1] INFO  testCases.TC_002_UpComingBikes - Retrieved Bike Details
+2026-02-09 10:34:58 [TestNG-test-ChromeTest-1] INFO  testCases.TC_002_UpComingBikes - ** Finished TC_002_UpComingBikes **
+2026-02-09 10:41:26 [TestNG-test-ChromeTest-3] INFO  testCases.TC_003_UsedCars - ** Started TC_003_UsedCars **
+2026-02-09 10:41:26 [TestNG-test-ChromeTest-2] INFO  testCases.TC_002_UpComingBikes - ** Starting TC_002_UpComingBikes **
+2026-02-09 10:41:51 [TestNG-test-ChromeTest-3] INFO  testCases.TC_003_UsedCars - Hovered over More
+2026-02-09 10:41:54 [TestNG-test-ChromeTest-2] INFO  testCases.TC_002_UpComingBikes - Hovered on NewBikes
+2026-02-09 10:42:01 [TestNG-test-ChromeTest-1] INFO  testCases.TC_004_InvalidUserDetails - ** Started TC_004_InvalidUserDetails **
+2026-02-09 10:42:02 [TestNG-test-ChromeTest-1] INFO  testCases.TC_004_InvalidUserDetails - Clicked on Login icon
+2026-02-09 10:42:03 [TestNG-test-ChromeTest-1] INFO  testCases.TC_004_InvalidUserDetails - Selected Google as Signin Option
+2026-02-09 10:42:05 [TestNG-test-ChromeTest-2] INFO  testCases.TC_002_UpComingBikes - Clicked on Upcoming Bikes
+2026-02-09 10:42:08 [TestNG-test-ChromeTest-5] INFO  testCases.TC_004_InvalidUserDetails - Switched to Login Page
+2026-02-09 10:42:11 [TestNG-test-ChromeTest-5] INFO  testCases.TC_004_InvalidUserDetails - Invalid input is entered
+2026-02-09 10:42:11 [TestNG-test-ChromeTest-5] INFO  testCases.TC_004_InvalidUserDetails - Clicked on Next Button
+2026-02-09 10:42:12 [TestNG-test-ChromeTest-5] INFO  testCases.TC_004_InvalidUserDetails - Captured a ScreenShot
+2026-02-09 10:42:12 [TestNG-test-ChromeTest-5] INFO  testCases.TC_004_InvalidUserDetails - ** Finished TC_004_InvalidUserDetails **
+2026-02-09 10:42:14 [TestNG-test-ChromeTest-3] INFO  testCases.TC_003_UsedCars - Clicked on Used Cars
+2026-02-09 10:42:15 [TestNG-test-ChromeTest-3] INFO  testCases.TC_003_UsedCars - Selected City as Chennai
+2026-02-09 10:42:17 [TestNG-test-ChromeTest-3] INFO  testCases.TC_003_UsedCars - Retrieved all Popular Models
+2026-02-09 10:42:17 [TestNG-test-ChromeTest-3] INFO  testCases.TC_003_UsedCars - ** Finished TC_003_UsedCars **
+2026-02-09 10:42:17 [TestNG-test-ChromeTest-2] INFO  testCases.TC_002_UpComingBikes - Selected the Bike Model
+2026-02-09 10:42:31 [TestNG-test-ChromeTest-2] INFO  testCases.TC_002_UpComingBikes - Retrieved Bike Details
+2026-02-09 10:42:31 [TestNG-test-ChromeTest-2] INFO  testCases.TC_002_UpComingBikes - ** Finished TC_002_UpComingBikes **

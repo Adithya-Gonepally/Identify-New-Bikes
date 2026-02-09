@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="All Test Suite" thread-count="5">
+    <listeners>
+        <listener class-name="Listeners.MyListeners"/>
+    </listeners>
+
+    <test name="ChromeTest" thread-count="5" parallel="classes">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="os" value="windows"/>
+        <classes>
+            <class name="testCases.TC_001_HomePage"/>
+            <class name="testCases.TC_002_UpComingBikes"/>
+            <class name="testCases.TC_003_UsedCars"/>
+            <class name="testCases.TC_004_InvalidUserDetails"/>
+        </classes>
+    </test>
+
+</suite>
